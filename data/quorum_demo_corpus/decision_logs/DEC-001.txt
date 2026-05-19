@@ -1,0 +1,24 @@
+DOC_ID: DEC-001
+DOC_TYPE: decision_log
+TITLE: Activation review decision log
+DATE: 2026-02-09
+PERSONA: Product Leadership
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: activation_funnel
+SOURCE_RELIABILITY: high
+---
+Meeting summary:
+Activation review focused on the drop between first project created and first collaborator invited.
+
+Signals discussed:
+- Analytics shows only 38% of new workspaces invite a collaborator.
+- Support sees repeated questions about access visibility.
+- Sales hears enterprise prospects ask for role templates.
+- Customer success reports solo champions delaying broader rollout.
+
+Decision:
+PM team will investigate whether invite hesitancy is primarily caused by unclear permissions, weak invite context, or premature invite timing.
+
+Next step:
+Produce a PRD recommendation with evidence and success metrics by February 16.

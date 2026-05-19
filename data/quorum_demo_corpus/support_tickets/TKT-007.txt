@@ -1,0 +1,16 @@
+DOC_ID: TKT-007
+DOC_TYPE: support_ticket
+TITLE: Global search cannot find archived project
+DATE: 2026-02-18
+PERSONA: Operations Manager
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: global_search
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Search says no results but project exists
+
+BODY:
+I searched for an archived customer migration project using the old customer code and got no results. A teammate later found it by navigating through the archive manually.
+
+Global search should include archived projects and known aliases. If archived content is excluded, the UI should say that clearly instead of returning an empty result.

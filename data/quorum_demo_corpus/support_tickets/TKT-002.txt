@@ -1,0 +1,16 @@
+DOC_ID: TKT-002
+DOC_TYPE: support_ticket
+TITLE: Invite email does not tell teammate what to do
+DATE: 2026-01-24
+PERSONA: Team Lead
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: invite_email
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Invite email needs project context
+
+BODY:
+My teammate received the RelayOps invite but did not accept because the email looked generic. It just said I invited them to a workspace.
+
+For our workflow, people need to know which project they are joining and what action is waiting for them. I had to send a second email explaining the launch handoff. It would be much better if I could add a message and attach the project directly to the invite.

@@ -1,0 +1,24 @@
+DOC_ID: AN-004
+DOC_TYPE: analytics_summary
+TITLE: Template discovery and project creation funnel
+DATE: 2026-02-19
+PERSONA: Product Analyst
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: template_discovery
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-01-20 to 2026-02-18
+
+Template funnel:
+1. Create project clicked: 5,900 sessions
+2. Template gallery opened: 4,020 sessions (68%)
+3. Template preview opened: 1,820 sessions (31%)
+4. Template selected: 910 sessions (15%)
+5. Project created from template: 720 sessions (12%)
+
+Observed issue:
+Users search for templates using job language such as "client launch", "implementation", and "weekly ops", but template titles use internal categories such as "delivery workflow" and "standard handoff".
+
+Opportunity:
+Improve template search synonyms and show three recommended templates before the full gallery.

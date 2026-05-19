@@ -1,0 +1,25 @@
+DOC_ID: INT-003
+DOC_TYPE: interview
+TITLE: Admin wants to configure workspace before inviting users
+DATE: 2026-01-19
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: workspace_setup
+SOURCE_RELIABILITY: high
+---
+Interviewer: Where do you get stuck in setup?
+
+Participant: RelayOps asks me to invite my team before I understand the workspace structure. I want to set up projects, templates, and permissions first.
+
+Interviewer: Why does the current order cause friction?
+
+Participant: If I invite people too early, they land in an empty workspace and ask me what to do. Then I look unprepared. For enterprise rollouts, the admin needs a staging area.
+
+Interviewer: What do you do today?
+
+Participant: I skip the invite step and come back later. But honestly, sometimes I forget. Our pilot had 14 licenses but only 3 active users after the first month.
+
+Interviewer: What would make you more likely to invite people?
+
+Participant: Give me a readiness checklist. Let me know when the workspace has enough structure to invite the team confidently.

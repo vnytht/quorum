@@ -1,0 +1,24 @@
+DOC_ID: AN-001
+DOC_TYPE: analytics_summary
+TITLE: Activation funnel for new workspaces
+DATE: 2026-02-07
+PERSONA: Product Analyst
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: activation_funnel
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2025-12-01 to 2026-01-31
+
+New workspace activation funnel:
+1. Workspace created: 4,820 workspaces
+2. First project created: 3,085 workspaces (64%)
+3. First collaborator invited: 1,832 workspaces (38%)
+4. First collaborator accepted invite: 1,301 workspaces (27%)
+5. Activated team milestone reached: 1,060 workspaces (22%)
+
+Drop-off:
+The largest absolute drop happens between project creation and collaborator invitation. Business and Enterprise plans have lower invite conversion than Team plans despite higher project creation.
+
+Segment note:
+Enterprise admins spend more time in permission settings before inviting collaborators.

@@ -1,0 +1,25 @@
+DOC_ID: AN-020
+DOC_TYPE: analytics_summary
+TITLE: Analysis: dashboard sharing
+DATE: 2026-03-21
+PERSONA: RevOps Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: dashboard_sharing
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-01 to 2026-03-01
+
+Workflow analyzed: dashboard sharing
+
+Funnel:
+1. Workflow opened: 4940 sessions
+2. Key action started: 3180 sessions
+3. Review or confirmation reached: 1640 sessions
+4. Workflow completed: 900 sessions
+
+Observed issue:
+stakeholders cannot access shared dashboards without the right permissions. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need share links with viewer controls, expiration, and visible access warnings. Suggested success metric: dashboard share completion rate.

@@ -1,0 +1,24 @@
+DOC_ID: INT-015
+DOC_TYPE: interview
+TITLE: Interview: localization
+DATE: 2026-03-16
+PERSONA: Regional Ops Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: localization
+SOURCE_RELIABILITY: medium
+---
+Interviewer: Walk me through your experience with localization.
+
+Participant: The problem is that non-US teams struggle with untranslated setup, date formats, and approval language. I understand what I want to do, but the product makes me feel like I could make a mistake.
+
+Interviewer: What do you do today?
+
+Participant: I either ask someone else, export data manually, or delay the workflow until I have more confidence. That slows the team down.
+
+Interviewer: What would help?
+
+Participant: I need localized onboarding, regional formatting, and translated templates. If I had that, I would complete the workflow without opening a support ticket.
+
+Interview note:
+Participant 15 specifically mentioned localization, translation, locale as the language they would use when searching for help.

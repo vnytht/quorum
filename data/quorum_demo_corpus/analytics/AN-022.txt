@@ -1,0 +1,25 @@
+DOC_ID: AN-022
+DOC_TYPE: analytics_summary
+TITLE: Analysis: permissions audit logs
+DATE: 2026-03-23
+PERSONA: IT Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: audit_logs
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-03 to 2026-03-03
+
+Workflow analyzed: permissions audit logs
+
+Funnel:
+1. Workflow opened: 5014 sessions
+2. Key action started: 3238 sessions
+3. Review or confirmation reached: 1674 sessions
+4. Workflow completed: 922 sessions
+
+Observed issue:
+security reviews take too long because admins cannot explain who changed access. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need filterable audit logs for role changes, exports, and admin actions. Suggested success metric: time to complete access review.

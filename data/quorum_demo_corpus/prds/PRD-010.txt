@@ -1,0 +1,21 @@
+DOC_ID: PRD-010
+DOC_TYPE: prd
+TITLE: PRD: localization
+DATE: 2026-03-11
+PERSONA: Regional Ops Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: localization
+SOURCE_RELIABILITY: medium
+---
+Problem:
+Customers struggle with localization because non-US teams struggle with untranslated setup, date formats, and approval language.
+
+V0 requirements:
+1. Provide localized onboarding, regional formatting, and translated templates.
+2. Instrument non-US activation rate.
+3. Show clear empty, loading, success, and error states.
+4. Preserve an audit trail of important user actions.
+
+Non-goal:
+Do not redesign the entire product area in the first release.

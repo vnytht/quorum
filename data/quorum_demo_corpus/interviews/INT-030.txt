@@ -1,0 +1,24 @@
+DOC_ID: INT-030
+DOC_TYPE: interview
+TITLE: Interview: dashboard sharing
+DATE: 2026-03-07
+PERSONA: RevOps Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: dashboard_sharing
+SOURCE_RELIABILITY: medium
+---
+Interviewer: Walk me through your experience with dashboard sharing.
+
+Participant: The problem is that stakeholders cannot access shared dashboards without the right permissions. I understand what I want to do, but the product makes me feel like I could make a mistake.
+
+Interviewer: What do you do today?
+
+Participant: I either ask someone else, export data manually, or delay the workflow until I have more confidence. That slows the team down.
+
+Interviewer: What would help?
+
+Participant: I need share links with viewer controls, expiration, and visible access warnings. If I had that, I would complete the workflow without opening a support ticket.
+
+Interview note:
+Participant 30 specifically mentioned dashboard, share, viewer as the language they would use when searching for help.

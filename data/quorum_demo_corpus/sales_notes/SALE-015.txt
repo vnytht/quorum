@@ -1,0 +1,18 @@
+DOC_ID: SALE-015
+DOC_TYPE: sales_note
+TITLE: Sales note: permissions audit logs
+DATE: 2026-03-16
+PERSONA: IT Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: audit_logs
+SOURCE_RELIABILITY: medium
+---
+Sales note:
+The buyer asked about permissions audit logs during evaluation. They compared RelayOps against competitors that make the workflow easier to verify.
+
+Objection:
+"security reviews take too long because admins cannot explain who changed access. We need to know the product can handle this before we roll it out."
+
+Requested proof:
+Show filterable audit logs for role changes, exports, and admin actions and provide evidence that time to complete access review improves for similar customers.

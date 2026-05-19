@@ -1,0 +1,18 @@
+DOC_ID: SALE-016
+DOC_TYPE: sales_note
+TITLE: Sales note: onboarding experiments
+DATE: 2026-03-17
+PERSONA: Growth PM
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: onboarding_experiments
+SOURCE_RELIABILITY: medium
+---
+Sales note:
+The buyer asked about onboarding experiments during evaluation. They compared RelayOps against competitors that make the workflow easier to verify.
+
+Objection:
+"teams cannot tell which onboarding checklist variant improves activation. We need to know the product can handle this before we roll it out."
+
+Requested proof:
+Show experiment labels, cohort metrics, and activation lift reporting and provide evidence that activation lift by cohort improves for similar customers.

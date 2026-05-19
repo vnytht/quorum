@@ -1,0 +1,24 @@
+DOC_ID: INT-035
+DOC_TYPE: interview
+TITLE: Interview: notification digests
+DATE: 2026-03-12
+PERSONA: Project Manager
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: notification_digest
+SOURCE_RELIABILITY: high
+---
+Interviewer: Walk me through your experience with notification digests.
+
+Participant: The problem is that users ignore notifications because real updates are mixed with low-value noise. I understand what I want to do, but the product makes me feel like I could make a mistake.
+
+Interviewer: What do you do today?
+
+Participant: I either ask someone else, export data manually, or delay the workflow until I have more confidence. That slows the team down.
+
+Interviewer: What would help?
+
+Participant: I need daily digest controls, priority filters, and quiet hours. If I had that, I would complete the workflow without opening a support ticket.
+
+Interview note:
+Participant 35 specifically mentioned digest, notification, quiet as the language they would use when searching for help.

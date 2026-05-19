@@ -1,0 +1,17 @@
+DOC_ID: CS-005
+DOC_TYPE: customer_success
+TITLE: Automation setup blocked during rollout
+DATE: 2026-02-23
+PERSONA: Customer Success Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: automation_rules
+SOURCE_RELIABILITY: medium
+---
+Account: Peakline Ops
+
+CSM note:
+The customer wanted to automate reminders for overdue launch tasks, but the admin could not complete the rule without help. They understood the desired workflow but not the builder language.
+
+Customer request:
+Start with plain-English automation recipes and let users edit them after creation.

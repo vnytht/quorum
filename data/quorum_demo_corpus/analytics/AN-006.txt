@@ -1,0 +1,24 @@
+DOC_ID: AN-006
+DOC_TYPE: analytics_summary
+TITLE: Automation rule creation failures
+DATE: 2026-02-21
+PERSONA: Product Analyst
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: automation_rules
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-01-25 to 2026-02-21
+
+Automation builder funnel:
+1. Automation builder opened: 3,480 sessions
+2. Trigger selected: 2,210 sessions (64%)
+3. Condition added: 1,020 sessions (29%)
+4. Action selected: 760 sessions (22%)
+5. Rule activated: 410 sessions (12%)
+
+Observed issue:
+Users abandon when adding conditions because the builder uses technical terms like "state transition" and "object attribute".
+
+Opportunity:
+Provide plain-language templates such as "When a task is blocked for 3 days, notify the owner."

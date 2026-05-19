@@ -1,0 +1,21 @@
+DOC_ID: CS-014
+DOC_TYPE: customer_success
+TITLE: CS note: permissions audit logs
+DATE: 2026-03-15
+PERSONA: IT Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: audit_logs
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised permissions audit logs during implementation. They said security reviews take too long because admins cannot explain who changed access.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize filterable audit logs for role changes, exports, and admin actions. Track time to complete access review after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

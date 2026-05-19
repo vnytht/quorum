@@ -1,0 +1,18 @@
+DOC_ID: SALE-013
+DOC_TYPE: sales_note
+TITLE: Sales note: dashboard sharing
+DATE: 2026-03-14
+PERSONA: RevOps Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: dashboard_sharing
+SOURCE_RELIABILITY: medium
+---
+Sales note:
+The buyer asked about dashboard sharing during evaluation. They compared RelayOps against competitors that make the workflow easier to verify.
+
+Objection:
+"stakeholders cannot access shared dashboards without the right permissions. We need to know the product can handle this before we roll it out."
+
+Requested proof:
+Show share links with viewer controls, expiration, and visible access warnings and provide evidence that dashboard share completion rate improves for similar customers.

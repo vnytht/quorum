@@ -1,0 +1,18 @@
+DOC_ID: SALE-017
+DOC_TYPE: sales_note
+TITLE: Sales note: AI summaries
+DATE: 2026-03-18
+PERSONA: Product Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: ai_summaries
+SOURCE_RELIABILITY: medium
+---
+Sales note:
+The buyer asked about AI summaries during evaluation. They compared RelayOps against competitors that make the workflow easier to verify.
+
+Objection:
+"users do not trust AI summaries when cited evidence is missing or too broad. We need to know the product can handle this before we roll it out."
+
+Requested proof:
+Show sentence-level citations, confidence labels, and a way to correct summaries and provide evidence that AI summary acceptance rate improves for similar customers.

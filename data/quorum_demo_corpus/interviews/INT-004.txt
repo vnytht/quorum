@@ -1,0 +1,21 @@
+DOC_ID: INT-004
+DOC_TYPE: interview
+TITLE: Operations manager struggles with mobile task assignment
+DATE: 2026-02-03
+PERSONA: Operations Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: mobile_onboarding
+SOURCE_RELIABILITY: high
+---
+Interviewer: When do you use RelayOps on mobile?
+
+Participant: Mostly when I am walking between job sites. I need to create a task quickly and assign it to the right person.
+
+Interviewer: What slows you down?
+
+Participant: The assignee picker is too much. I see everyone in the company, not just the people on that project. I usually give up and make a note to do it later on my laptop.
+
+Interviewer: What would help?
+
+Participant: Show the people already attached to the project first. If I could pick from five relevant people instead of the whole company, I would actually use mobile for task assignment.

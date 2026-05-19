@@ -1,0 +1,20 @@
+DOC_ID: TKT-014
+DOC_TYPE: support_ticket
+TITLE: Support ticket: localization
+DATE: 2026-03-15
+PERSONA: Regional Ops Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: localization
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Need help with localization
+
+BODY:
+We are blocked because non-US teams struggle with untranslated setup, date formats, and approval language. The current experience does not explain what will happen next, so we are afraid to continue.
+
+Expected behavior:
+Please add localized onboarding, regional formatting, and translated templates. We need this to reduce support back-and-forth and complete the workflow confidently.
+
+Business impact:
+This affects non-US activation rate and creates extra operational work for our team.

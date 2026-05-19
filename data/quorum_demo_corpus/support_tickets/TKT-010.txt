@@ -1,0 +1,16 @@
+DOC_ID: TKT-010
+DOC_TYPE: support_ticket
+TITLE: Mentions get lost in long comment threads
+DATE: 2026-02-21
+PERSONA: Product Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: comments_mentions
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Decisions in comments need a better place
+
+BODY:
+We made a final scope decision in a comment thread, but nobody could find it two weeks later. Mentions and comment replies are useful in the moment, but decisions should be promoted somewhere permanent.
+
+Please add a way to mark a comment as a decision and link it to the related PRD or launch plan.

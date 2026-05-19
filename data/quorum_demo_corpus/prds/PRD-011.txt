@@ -1,0 +1,21 @@
+DOC_ID: PRD-011
+DOC_TYPE: prd
+TITLE: PRD: performance
+DATE: 2026-03-12
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: performance
+SOURCE_RELIABILITY: medium
+---
+Problem:
+Customers struggle with performance because large workspaces load slowly and make users think the app is broken.
+
+V0 requirements:
+1. Provide faster project loading, skeleton states, and clear progress feedback.
+2. Instrument p95 project load time.
+3. Show clear empty, loading, success, and error states.
+4. Preserve an audit trail of important user actions.
+
+Non-goal:
+Do not redesign the entire product area in the first release.

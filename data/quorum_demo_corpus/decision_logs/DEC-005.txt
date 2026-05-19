@@ -1,0 +1,21 @@
+DOC_ID: DEC-005
+DOC_TYPE: decision_log
+TITLE: SSO provisioning dry run decision
+DATE: 2026-02-25
+PERSONA: Product Leadership
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: sso_provisioning
+SOURCE_RELIABILITY: high
+---
+Meeting summary:
+Enterprise deals and support incidents show SSO provisioning risk is blocking rollout.
+
+Decision:
+Build a provisioning dry-run view before expanding SSO configuration options.
+
+Rationale:
+IT admins need to see who will be created, matched, deactivated, or flagged before turning SCIM on.
+
+Open question:
+Should dry run be mandatory before the first production provisioning sync?

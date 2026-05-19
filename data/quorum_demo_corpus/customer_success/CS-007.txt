@@ -1,0 +1,21 @@
+DOC_ID: CS-007
+DOC_TYPE: customer_success
+TITLE: CS note: enterprise admin controls
+DATE: 2026-03-08
+PERSONA: IT Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: enterprise_admin_controls
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised enterprise admin controls during implementation. They said large customers need delegated administration without granting full account owner access.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize scoped admin roles, approval policies, and admin activity visibility. Track enterprise rollout completion rate after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

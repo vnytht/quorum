@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quorum</title>
+    <link rel="stylesheet" href="/styles.css?v=20260518-floating-suggestions" />
+  </head>
+  <body>
+    <aside class="side-nav">
+      <div>
+        <div class="brand">Quorum</div>
+        <p>Product research search</p>
+      </div>
+      <nav aria-label="Primary">
+        <button class="nav-button active" data-view="search" type="button">Search</button>
+        <button class="nav-button" data-view="history" type="button">History</button>
+        <button class="nav-button" data-view="library" type="button">Library</button>
+      </nav>
+      <small id="doc-count">Loading sources...</small>
+    </aside>
+
+    <main class="app-layout">
+      <section class="main-panel">
+        <section class="view active" id="view-search">
+          <header class="search-hero">
+            <p class="eyebrow">Ask across product knowledge</p>
+            <h1>Ask a product question.</h1>
+            <p class="lede">Get a cited answer across research, tickets, notes, analytics, PRDs, and decisions.</p>
+          </header>
+
+          <div class="search-composer">
+            <form class="search-box" id="query-form">
+              <input id="query-input" name="query" autocomplete="off" placeholder="Ask about onboarding, imports, dashboards, permissions, AI summaries..." aria-label="Product research question" />
+              <button type="submit">Search</button>
+            </form>
+            <div class="suggestion-panel" id="suggestion-panel" aria-label="Suggested questions">
+              <p>Try one of these</p>
+              <div>
+                <button type="button" onclick="document.querySelector('#query-input').value = this.textContent.trim(); document.querySelector('#query-form').requestSubmit();">Why are teams dropping off before inviting collaborators?</button>
+                <button type="button" onclick="document.querySelector('#query-input').value = this.textContent.trim(); document.querySelector('#query-form').requestSubmit();">Why are data imports failing?</button>
+                <button type="button" onclick="document.querySelector('#query-input').value = this.textContent.trim(); document.querySelector('#query-form').requestSubmit();">Why are dashboards hard to share?</button>
+                <button type="button" onclick="document.querySelector('#query-input').value = this.textContent.trim(); document.querySelector('#query-form').requestSubmit();">Why do admins need audit logs?</button>
+                <button type="button" onclick="document.querySelector('#query-input').value = this.textContent.trim(); document.querySelector('#query-form').requestSubmit();">Why are users confused by AI summaries?</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="source-row" id="source-chips" aria-label="Source filters"></div>
+          <p class="status-line" id="status-line">Ready</p>
+          <p class="truth-note">Current demo: real local retrieval over a synthetic RelayOps corpus plus anything you add in Library.</p>
+          <div class="process-panel" id="process-panel" aria-label="Search process">
+            <div data-step="load"><span></span>Load sources</div>
+            <div data-step="filter"><span></span>Filter scope</div>
+            <div data-step="rank"><span></span>Rank chunks</div>
+            <div data-step="synthesize"><span></span>Synthesize answer</div>
+            <div data-step="cite"><span></span>Cite sources</div>
+          </div>
+
+          <section class="answer-panel" id="answer-panel">
+            <div class="empty-state">
+              <h2>Start with a question.</h2>
+              <p>Quorum will return a short answer, key findings, and clickable sources so you can verify every claim.</p>
+            </div>
+          </section>
+        </section>
+
+        <section class="view" id="view-history">
+          <header class="simple-header">
+            <p class="eyebrow">Previous searches</p>
+            <h1>Recent questions</h1>
+          </header>
+          <div class="history-list" id="history-list"></div>
+        </section>
+
+        <section class="view" id="view-library">
+          <header class="simple-header">
+            <p class="eyebrow">Library</p>
+            <h1>Sources Quorum can search</h1>
+            <p class="lede">These are the current searchable resources. Demo sources are synthetic RelayOps docs; manually added sources are saved locally and included in the next search.</p>
+          </header>
+
+          <div class="library-tools">
+            <input id="library-search" type="search" placeholder="Search sources" />
+            <select id="library-filter">
+              <option value="all">All source types</option>
+            </select>
+          </div>
+
+          <details class="add-source">
+            <summary>Add a source manually</summary>
+            <form id="add-source-form">
+              <div class="form-grid">
+                <label>Title<input name="title" required placeholder="Customer call note" /></label>
+                <label>Type
+                  <select name="doc_type">
+                    <option value="interview">Research</option>
+                    <option value="support_ticket">Support</option>
+                    <option value="customer_success">Customer success</option>
+                    <option value="sales_note">Sales</option>
+                    <option value="analytics_summary">Analytics</option>
+                    <option value="prd">PRD</option>
+                    <option value="decision_log">Decision log</option>
+                  </select>
+                </label>
+                <label>Persona<input name="persona" required placeholder="Admin" /></label>
+                <label>Workflow<input name="workflow" required placeholder="team_invitation" /></label>
+              </div>
+              <label>Text<textarea name="body" required placeholder="Paste the relevant note, ticket, transcript, or report."></textarea></label>
+              <div class="form-actions">
+                <button type="submit">Save source</button>
+                <span id="add-source-status"></span>
+              </div>
+            </form>
+          </details>
+
+          <div class="library-list" id="library-list"></div>
+        </section>
+      </section>
+
+      <aside class="source-panel" id="source-panel">
+        <div id="source-detail">
+          <p class="eyebrow">Source</p>
+          <h2>Select a citation</h2>
+          <p class="lede">Click a source chip like [1] in the answer to inspect the original text.</p>
+        </div>
+      </aside>
+    </main>
+
+    <script src="/app.answer.js?v=20260518-floating-suggestions"></script>
+  </body>
+</html>

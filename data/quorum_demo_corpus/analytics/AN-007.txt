@@ -1,0 +1,25 @@
+DOC_ID: AN-007
+DOC_TYPE: analytics_summary
+TITLE: Analysis: data imports
+DATE: 2026-03-08
+PERSONA: Operations Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: data_migration
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-08 to 2026-03-08
+
+Workflow analyzed: data imports
+
+Funnel:
+1. Workflow opened: 4459 sessions
+2. Key action started: 2803 sessions
+3. Review or confirmation reached: 1419 sessions
+4. Workflow completed: 757 sessions
+
+Observed issue:
+CSV and CRM imports fail silently or require manual cleanup. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need preview field mapping, validation errors, and rollback before committing an import. Suggested success metric: successful first import rate.

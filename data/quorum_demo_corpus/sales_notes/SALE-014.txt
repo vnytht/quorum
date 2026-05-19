@@ -1,0 +1,18 @@
+DOC_ID: SALE-014
+DOC_TYPE: sales_note
+TITLE: Sales note: bulk actions
+DATE: 2026-03-15
+PERSONA: Team Lead
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: bulk_actions
+SOURCE_RELIABILITY: medium
+---
+Sales note:
+The buyer asked about bulk actions during evaluation. They compared RelayOps against competitors that make the workflow easier to verify.
+
+Objection:
+"admins are afraid bulk updates will modify the wrong tasks. We need to know the product can handle this before we roll it out."
+
+Requested proof:
+Show preview affected records, undo bulk changes, and show a confirmation summary and provide evidence that bulk action completion without support contact improves for similar customers.

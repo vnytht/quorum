@@ -1,0 +1,20 @@
+DOC_ID: CS-003
+DOC_TYPE: customer_success
+TITLE: Slack integration adoption drops after alert fatigue
+DATE: 2026-02-17
+PERSONA: Customer Success Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: integration_alerts
+SOURCE_RELIABILITY: medium
+---
+Account: Atlas Build
+
+CSM note:
+The team connected Slack during onboarding and initially liked it, but usage dropped after the project channel became noisy. The admin disabled the integration for two teams and asked for alert presets.
+
+Observed pattern:
+Teams want Slack alerts for important workflow changes, not every comment. Alert fatigue creates a trust problem because users start ignoring notifications from RelayOps.
+
+Customer request:
+Provide presets such as "quiet", "standard", and "launch-critical".

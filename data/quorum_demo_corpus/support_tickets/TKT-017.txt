@@ -1,0 +1,20 @@
+DOC_ID: TKT-017
+DOC_TYPE: support_ticket
+TITLE: Support ticket: dashboard sharing
+DATE: 2026-03-18
+PERSONA: RevOps Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: dashboard_sharing
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Need help with dashboard sharing
+
+BODY:
+We are blocked because stakeholders cannot access shared dashboards without the right permissions. The current experience does not explain what will happen next, so we are afraid to continue.
+
+Expected behavior:
+Please add share links with viewer controls, expiration, and visible access warnings. We need this to reduce support back-and-forth and complete the workflow confidently.
+
+Business impact:
+This affects dashboard share completion rate and creates extra operational work for our team.

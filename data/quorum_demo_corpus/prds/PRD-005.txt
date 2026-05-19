@@ -1,0 +1,21 @@
+DOC_ID: PRD-005
+DOC_TYPE: prd
+TITLE: Webhook observability v0
+DATE: 2026-02-14
+PERSONA: Engineering Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: api_webhooks
+SOURCE_RELIABILITY: medium
+---
+Problem:
+API customers cannot confidently move webhook integrations into production without delivery visibility and replay.
+
+V0 requirements:
+1. Show webhook delivery attempts with timestamp, response code, and endpoint.
+2. Show payload preview with sensitive fields redacted.
+3. Allow replay for failed events.
+4. Export event logs for debugging.
+
+Non-goal:
+Do not build a full API observability platform in the first release.

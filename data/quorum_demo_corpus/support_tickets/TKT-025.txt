@@ -1,0 +1,20 @@
+DOC_ID: TKT-025
+DOC_TYPE: support_ticket
+TITLE: Support ticket: roadmap prioritization
+DATE: 2026-03-02
+PERSONA: Product Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: roadmap_prioritization
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Need help with roadmap prioritization
+
+BODY:
+We are blocked because PMs cannot connect roadmap choices back to customer evidence and revenue impact. The current experience does not explain what will happen next, so we are afraid to continue.
+
+Expected behavior:
+Please add evidence-weighted opportunity scoring and linked customer asks. We need this to reduce support back-and-forth and complete the workflow confidently.
+
+Business impact:
+This affects roadmap decision cycle time and creates extra operational work for our team.

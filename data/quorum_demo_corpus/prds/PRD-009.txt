@@ -1,0 +1,21 @@
+DOC_ID: PRD-009
+DOC_TYPE: prd
+TITLE: PRD: roadmap prioritization
+DATE: 2026-03-10
+PERSONA: Product Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: roadmap_prioritization
+SOURCE_RELIABILITY: medium
+---
+Problem:
+Customers struggle with roadmap prioritization because PMs cannot connect roadmap choices back to customer evidence and revenue impact.
+
+V0 requirements:
+1. Provide evidence-weighted opportunity scoring and linked customer asks.
+2. Instrument roadmap decision cycle time.
+3. Show clear empty, loading, success, and error states.
+4. Preserve an audit trail of important user actions.
+
+Non-goal:
+Do not redesign the entire product area in the first release.

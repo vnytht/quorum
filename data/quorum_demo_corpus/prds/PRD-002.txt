@@ -1,0 +1,21 @@
+DOC_ID: PRD-002
+DOC_TYPE: prd
+TITLE: Reporting export improvements v0
+DATE: 2026-01-28
+PERSONA: RevOps Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: reporting_export
+SOURCE_RELIABILITY: medium
+---
+Problem:
+Customers need shareable reports for stakeholders who do not have RelayOps access. Current export quality is inconsistent and does not reliably preserve filters.
+
+V0 requirements:
+1. Export PDF and CSV from account health dashboards.
+2. Preserve active filters in the exported report.
+3. Show generated timestamp and date range.
+4. Return a clear error state when export fails.
+
+Open question:
+Should PDF exports be optimized for executive presentation, or is a raw data export enough for the first release?

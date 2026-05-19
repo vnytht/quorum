@@ -1,0 +1,25 @@
+DOC_ID: INT-002
+DOC_TYPE: interview
+TITLE: Team lead sends separate explanation before RelayOps invite
+DATE: 2026-01-15
+PERSONA: Team Lead
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: invite_email
+SOURCE_RELIABILITY: high
+---
+Interviewer: How do collaborators react when you invite them to RelayOps?
+
+Participant: Most people ignore the first invite. The email says they were invited to a workspace, but it does not explain why they should care or what task is waiting for them.
+
+Interviewer: How do you handle that?
+
+Participant: I send a separate Slack message with context: "Please join this because the Q1 launch checklist is there." If I do not do that, the invite sits unopened.
+
+Interviewer: Is this a big problem?
+
+Participant: It is annoying because the whole point of the tool is team coordination. If I need to coordinate in Slack before RelayOps works, that defeats the purpose.
+
+Interviewer: What would improve it?
+
+Participant: Let me add a short note to the invite and show the project or handoff that needs attention. The recipient should know exactly why they are being asked to join.

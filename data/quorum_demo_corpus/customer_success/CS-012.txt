@@ -1,0 +1,21 @@
+DOC_ID: CS-012
+DOC_TYPE: customer_success
+TITLE: CS note: dashboard sharing
+DATE: 2026-03-13
+PERSONA: RevOps Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: dashboard_sharing
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised dashboard sharing during implementation. They said stakeholders cannot access shared dashboards without the right permissions.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize share links with viewer controls, expiration, and visible access warnings. Track dashboard share completion rate after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

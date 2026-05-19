@@ -1,0 +1,20 @@
+DOC_ID: SALE-002
+DOC_TYPE: sales_note
+TITLE: Prospect compares reporting exports against Asana and Monday
+DATE: 2026-02-07
+PERSONA: Economic Buyer
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: reporting_export
+SOURCE_RELIABILITY: medium
+---
+Account: Horizon BioSystems
+
+Sales note:
+Prospect liked RelayOps dashboards but compared export quality against Asana and Monday. They said leadership reporting is a buying criterion because executives do not log into project tools.
+
+Objection:
+"If the PDF does not look board-ready, my team will still rebuild the report manually."
+
+Requested proof:
+Send sample exports with filters, date range, owner, and generated timestamp visible.

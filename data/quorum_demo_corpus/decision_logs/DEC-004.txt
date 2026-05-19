@@ -1,0 +1,21 @@
+DOC_ID: DEC-004
+DOC_TYPE: decision_log
+TITLE: Template search prioritization decision
+DATE: 2026-02-24
+PERSONA: Product Leadership
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: template_discovery
+SOURCE_RELIABILITY: high
+---
+Meeting summary:
+Product reviewed template discovery evidence from analytics, customer success, and interviews.
+
+Decision:
+Prioritize synonym matching and role-based template recommendations before adding more templates.
+
+Rationale:
+Customers are not asking for more templates first. They are struggling to find existing templates because naming does not match their mental model.
+
+Success metric:
+Increase project-created-from-template rate from 12% to 20%.

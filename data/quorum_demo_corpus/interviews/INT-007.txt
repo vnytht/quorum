@@ -1,0 +1,21 @@
+DOC_ID: INT-007
+DOC_TYPE: interview
+TITLE: Project manager cannot find the right template
+DATE: 2026-02-18
+PERSONA: Project Manager
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: template_discovery
+SOURCE_RELIABILITY: high
+---
+Interviewer: How do you start a new project in RelayOps?
+
+Participant: I usually look for a template first, but the template names do not match how my team talks. I searched "client launch" and did not get the template our CSM later showed me.
+
+Interviewer: What happened next?
+
+Participant: I started from blank. It took longer, and then I found out there was already a good template hidden under a different name.
+
+Interviewer: What would help?
+
+Participant: Let me search with normal words. Also show the most common templates for my role before showing the whole gallery.

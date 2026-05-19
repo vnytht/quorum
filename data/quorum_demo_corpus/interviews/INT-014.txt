@@ -1,0 +1,24 @@
+DOC_ID: INT-014
+DOC_TYPE: interview
+TITLE: Interview: roadmap prioritization
+DATE: 2026-03-15
+PERSONA: Product Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: roadmap_prioritization
+SOURCE_RELIABILITY: high
+---
+Interviewer: Walk me through your experience with roadmap prioritization.
+
+Participant: The problem is that PMs cannot connect roadmap choices back to customer evidence and revenue impact. I understand what I want to do, but the product makes me feel like I could make a mistake.
+
+Interviewer: What do you do today?
+
+Participant: I either ask someone else, export data manually, or delay the workflow until I have more confidence. That slows the team down.
+
+Interviewer: What would help?
+
+Participant: I need evidence-weighted opportunity scoring and linked customer asks. If I had that, I would complete the workflow without opening a support ticket.
+
+Interview note:
+Participant 14 specifically mentioned roadmap, prioritization, evidence as the language they would use when searching for help.

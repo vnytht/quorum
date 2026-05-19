@@ -1,0 +1,17 @@
+DOC_ID: CS-004
+DOC_TYPE: customer_success
+TITLE: Template mismatch increases onboarding time
+DATE: 2026-02-22
+PERSONA: Customer Success Manager
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: template_discovery
+SOURCE_RELIABILITY: medium
+---
+Account: Riverbend Agency
+
+CSM note:
+The customer created three projects from scratch before discovering the implementation template. They searched for "client launch" and "handoff checklist", but the relevant template was named "delivery workflow".
+
+Impact:
+The admin spent an extra hour configuring project structure and asked for a list of recommended templates by use case.

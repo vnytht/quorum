@@ -1,0 +1,25 @@
+DOC_ID: AN-011
+DOC_TYPE: analytics_summary
+TITLE: Analysis: onboarding experiments
+DATE: 2026-03-12
+PERSONA: Growth PM
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: onboarding_experiments
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-12 to 2026-03-12
+
+Workflow analyzed: onboarding experiments
+
+Funnel:
+1. Workflow opened: 4607 sessions
+2. Key action started: 2919 sessions
+3. Review or confirmation reached: 1487 sessions
+4. Workflow completed: 801 sessions
+
+Observed issue:
+teams cannot tell which onboarding checklist variant improves activation. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need experiment labels, cohort metrics, and activation lift reporting. Suggested success metric: activation lift by cohort.

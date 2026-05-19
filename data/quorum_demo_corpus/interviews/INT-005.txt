@@ -1,0 +1,21 @@
+DOC_ID: INT-005
+DOC_TYPE: interview
+TITLE: RevOps lead needs trustworthy weekly reports
+DATE: 2026-02-06
+PERSONA: RevOps Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: reporting_export
+SOURCE_RELIABILITY: high
+---
+Interviewer: How do you share RelayOps progress with leadership?
+
+Participant: Every Friday I export a PDF summary and paste screenshots into a leadership deck. The export is supposed to save time, but it often fails or leaves out filters.
+
+Interviewer: What happens when the export fails?
+
+Participant: I do a manual screenshot flow. It is embarrassing because leadership asks why the numbers differ between the live report and the PDF.
+
+Interviewer: What do you need from the product?
+
+Participant: The exported report should preserve filters, show the generated timestamp, and make it obvious which data range was used.

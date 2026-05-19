@@ -1,0 +1,25 @@
+DOC_ID: AN-018
+DOC_TYPE: analytics_summary
+TITLE: Analysis: performance
+DATE: 2026-03-19
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: performance
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-19 to 2026-03-19
+
+Workflow analyzed: performance
+
+Funnel:
+1. Workflow opened: 4866 sessions
+2. Key action started: 3122 sessions
+3. Review or confirmation reached: 1606 sessions
+4. Workflow completed: 878 sessions
+
+Observed issue:
+large workspaces load slowly and make users think the app is broken. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need faster project loading, skeleton states, and clear progress feedback. Suggested success metric: p95 project load time.

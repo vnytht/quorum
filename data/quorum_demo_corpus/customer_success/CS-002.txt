@@ -1,0 +1,20 @@
+DOC_ID: CS-002
+DOC_TYPE: customer_success
+TITLE: Expansion delayed by unclear billing approval
+DATE: 2026-02-16
+PERSONA: Customer Success Manager
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: pricing_upgrade
+SOURCE_RELIABILITY: high
+---
+Account: Morrow Design
+
+CSM note:
+The champion wants to add seven seats for the implementation team, but finance will not approve until they see a plain-language cost breakdown. The champion said the billing page feels like it is hiding the true cost because it only shows the final number.
+
+Expansion risk:
+The account is likely to stay on 9 seats instead of expanding to 16 this quarter unless the purchase flow explains proration and renewal impact.
+
+Recommendation:
+Add a pre-confirmation cost summary and downloadable approval receipt.

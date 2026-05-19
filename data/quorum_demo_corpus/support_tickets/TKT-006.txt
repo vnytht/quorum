@@ -1,0 +1,18 @@
+DOC_ID: TKT-006
+DOC_TYPE: support_ticket
+TITLE: Slack integration sends too many duplicate alerts
+DATE: 2026-02-10
+PERSONA: Team Lead
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: integration_alerts
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Slack alerts are duplicative
+
+BODY:
+After connecting Slack, our launch channel received duplicate alerts for the same task updates. People muted the channel after two days.
+
+We only want alerts for blocked tasks, due date changes, and owner changes. The current integration sends a message for every comment and status change.
+
+Please add alert rules or a quieter default configuration.

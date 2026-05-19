@@ -1,0 +1,24 @@
+DOC_ID: INT-022
+DOC_TYPE: interview
+TITLE: Interview: AI summaries
+DATE: 2026-03-23
+PERSONA: Product Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: ai_summaries
+SOURCE_RELIABILITY: high
+---
+Interviewer: Walk me through your experience with AI summaries.
+
+Participant: The problem is that users do not trust AI summaries when cited evidence is missing or too broad. I understand what I want to do, but the product makes me feel like I could make a mistake.
+
+Interviewer: What do you do today?
+
+Participant: I either ask someone else, export data manually, or delay the workflow until I have more confidence. That slows the team down.
+
+Interviewer: What would help?
+
+Participant: I need sentence-level citations, confidence labels, and a way to correct summaries. If I had that, I would complete the workflow without opening a support ticket.
+
+Interview note:
+Participant 22 specifically mentioned ai, summary, summaries as the language they would use when searching for help.

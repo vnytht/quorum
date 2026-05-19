@@ -1,0 +1,21 @@
+DOC_ID: CS-009
+DOC_TYPE: customer_success
+TITLE: CS note: localization
+DATE: 2026-03-10
+PERSONA: Regional Ops Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: localization
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised localization during implementation. They said non-US teams struggle with untranslated setup, date formats, and approval language.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize localized onboarding, regional formatting, and translated templates. Track non-US activation rate after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

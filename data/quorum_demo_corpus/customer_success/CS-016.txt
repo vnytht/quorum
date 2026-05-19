@@ -1,0 +1,21 @@
+DOC_ID: CS-016
+DOC_TYPE: customer_success
+TITLE: CS note: AI summaries
+DATE: 2026-03-17
+PERSONA: Product Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: ai_summaries
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised AI summaries during implementation. They said users do not trust AI summaries when cited evidence is missing or too broad.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize sentence-level citations, confidence labels, and a way to correct summaries. Track AI summary acceptance rate after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

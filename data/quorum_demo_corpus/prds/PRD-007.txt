@@ -1,0 +1,21 @@
+DOC_ID: PRD-007
+DOC_TYPE: prd
+TITLE: PRD: mobile offline mode
+DATE: 2026-03-08
+PERSONA: Field Coordinator
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: mobile_offline
+SOURCE_RELIABILITY: medium
+---
+Problem:
+Customers struggle with mobile offline mode because field teams lose work when connectivity drops.
+
+V0 requirements:
+1. Provide offline drafts, sync status, conflict resolution, and retry controls.
+2. Instrument mobile task save success rate.
+3. Show clear empty, loading, success, and error states.
+4. Preserve an audit trail of important user actions.
+
+Non-goal:
+Do not redesign the entire product area in the first release.

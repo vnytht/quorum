@@ -1,0 +1,18 @@
+DOC_ID: TKT-001
+DOC_TYPE: support_ticket
+TITLE: Need preview of collaborator access before invite
+DATE: 2026-01-21
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: permission_setup
+SOURCE_RELIABILITY: high
+---
+SUBJECT: Can I see what a collaborator will have access to before I invite them?
+
+BODY:
+We are onboarding a contractor to help with a customer migration project. Before inviting them, I need to confirm they cannot see other customer projects or internal planning docs.
+
+The current invite modal lets me pick a role, but it does not show the actual projects, tasks, files, or notes that role can access. I searched the help center and still cannot tell if project permissions override workspace permissions.
+
+Please add a "preview access" option or a test invite mode. We have delayed inviting 7 external collaborators until we understand this.

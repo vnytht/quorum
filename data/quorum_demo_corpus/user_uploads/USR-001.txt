@@ -1,0 +1,11 @@
+DOC_ID: USR-001
+DOC_TYPE: customer_success
+TITLE: CS note: admin asks for launch checklist before invites
+DATE: 2026-02-15
+PERSONA: Customer Success Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: workspace_setup
+SOURCE_RELIABILITY: medium
+---
+Account note: The admin said they are waiting to invite the broader team until they have a launch checklist and permission review completed. They worry that inviting people before workspace setup is complete will create confusion and extra support questions. The CSM recommended a guided readiness checklist before sending team invites.

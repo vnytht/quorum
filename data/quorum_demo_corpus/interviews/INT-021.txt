@@ -1,0 +1,24 @@
+DOC_ID: INT-021
+DOC_TYPE: interview
+TITLE: Interview: onboarding experiments
+DATE: 2026-03-22
+PERSONA: Growth PM
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: onboarding_experiments
+SOURCE_RELIABILITY: medium
+---
+Interviewer: Walk me through your experience with onboarding experiments.
+
+Participant: The problem is that teams cannot tell which onboarding checklist variant improves activation. I understand what I want to do, but the product makes me feel like I could make a mistake.
+
+Interviewer: What do you do today?
+
+Participant: I either ask someone else, export data manually, or delay the workflow until I have more confidence. That slows the team down.
+
+Interviewer: What would help?
+
+Participant: I need experiment labels, cohort metrics, and activation lift reporting. If I had that, I would complete the workflow without opening a support ticket.
+
+Interview note:
+Participant 21 specifically mentioned experiment, onboarding, cohort as the language they would use when searching for help.

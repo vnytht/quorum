@@ -1,0 +1,25 @@
+DOC_ID: AN-015
+DOC_TYPE: analytics_summary
+TITLE: Analysis: enterprise admin controls
+DATE: 2026-03-16
+PERSONA: IT Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: enterprise_admin_controls
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-16 to 2026-03-16
+
+Workflow analyzed: enterprise admin controls
+
+Funnel:
+1. Workflow opened: 4755 sessions
+2. Key action started: 3035 sessions
+3. Review or confirmation reached: 1555 sessions
+4. Workflow completed: 845 sessions
+
+Observed issue:
+large customers need delegated administration without granting full account owner access. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need scoped admin roles, approval policies, and admin activity visibility. Suggested success metric: enterprise rollout completion rate.

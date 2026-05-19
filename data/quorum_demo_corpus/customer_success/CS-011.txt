@@ -1,0 +1,21 @@
+DOC_ID: CS-011
+DOC_TYPE: customer_success
+TITLE: CS note: data imports
+DATE: 2026-03-12
+PERSONA: Operations Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: data_migration
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised data imports during implementation. They said CSV and CRM imports fail silently or require manual cleanup.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize preview field mapping, validation errors, and rollback before committing an import. Track successful first import rate after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

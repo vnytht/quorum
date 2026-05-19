@@ -1,0 +1,21 @@
+DOC_ID: INT-008
+DOC_TYPE: interview
+TITLE: Enterprise admin needs SSO setup confidence
+DATE: 2026-02-17
+PERSONA: IT Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: sso_provisioning
+SOURCE_RELIABILITY: high
+---
+Interviewer: What was difficult about setting up RelayOps?
+
+Participant: SSO setup was intimidating because I could not test it with a small group before enabling it for everyone.
+
+Interviewer: What was unclear?
+
+Participant: The setup screen said the connection was valid, but it did not show which groups would be provisioned or whether existing users would be matched correctly.
+
+Interviewer: What would make you more confident?
+
+Participant: A dry run. Show me which users will be created, matched, or deactivated before I turn provisioning on.

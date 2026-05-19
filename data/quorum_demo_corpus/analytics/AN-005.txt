@@ -1,0 +1,23 @@
+DOC_ID: AN-005
+DOC_TYPE: analytics_summary
+TITLE: Global search zero-result analysis
+DATE: 2026-02-20
+PERSONA: Product Analyst
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: global_search
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-01 to 2026-02-20
+
+Global search:
+- 48,200 searches recorded.
+- 19% returned zero results.
+- 31% of zero-result searches were followed by users navigating manually to a project.
+- Common failed queries include teammate names, customer nicknames, and archived project codes.
+
+Observed issue:
+Search does not include archived project names, old aliases, or customer nicknames from notes. Users assume the item does not exist when the search returns empty.
+
+Segment note:
+Enterprise teams have higher zero-result rates because they use more internal abbreviations.

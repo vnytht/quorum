@@ -1,0 +1,24 @@
+DOC_ID: INT-028
+DOC_TYPE: interview
+TITLE: Interview: performance
+DATE: 2026-03-05
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: performance
+SOURCE_RELIABILITY: high
+---
+Interviewer: Walk me through your experience with performance.
+
+Participant: The problem is that large workspaces load slowly and make users think the app is broken. I understand what I want to do, but the product makes me feel like I could make a mistake.
+
+Interviewer: What do you do today?
+
+Participant: I either ask someone else, export data manually, or delay the workflow until I have more confidence. That slows the team down.
+
+Interviewer: What would help?
+
+Participant: I need faster project loading, skeleton states, and clear progress feedback. If I had that, I would complete the workflow without opening a support ticket.
+
+Interview note:
+Participant 28 specifically mentioned performance, slow, load as the language they would use when searching for help.

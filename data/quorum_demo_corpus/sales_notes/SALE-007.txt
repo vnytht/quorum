@@ -1,0 +1,18 @@
+DOC_ID: SALE-007
+DOC_TYPE: sales_note
+TITLE: Sales note: mobile offline mode
+DATE: 2026-03-08
+PERSONA: Field Coordinator
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: mobile_offline
+SOURCE_RELIABILITY: medium
+---
+Sales note:
+The buyer asked about mobile offline mode during evaluation. They compared RelayOps against competitors that make the workflow easier to verify.
+
+Objection:
+"field teams lose work when connectivity drops. We need to know the product can handle this before we roll it out."
+
+Requested proof:
+Show offline drafts, sync status, conflict resolution, and retry controls and provide evidence that mobile task save success rate improves for similar customers.

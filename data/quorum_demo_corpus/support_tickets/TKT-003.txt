@@ -1,0 +1,16 @@
+DOC_ID: TKT-003
+DOC_TYPE: support_ticket
+TITLE: Concerned invites will spam team notifications
+DATE: 2026-02-02
+PERSONA: Operations Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: notification_setup
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: What notifications are sent when I invite the whole team?
+
+BODY:
+We want to invite 28 people, but I cannot find a preview of the emails or in-app notifications they will receive. I am worried everyone will get multiple notifications before we finish configuring projects.
+
+Can admins send invites silently or schedule them after setup is done? Right now we are waiting because we do not want to create confusion.

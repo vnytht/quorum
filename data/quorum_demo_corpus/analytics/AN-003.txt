@@ -1,0 +1,26 @@
+DOC_ID: AN-003
+DOC_TYPE: analytics_summary
+TITLE: Mobile activation and first task completion
+DATE: 2026-02-14
+PERSONA: Product Analyst
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: mobile_onboarding
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-01-15 to 2026-02-14
+
+Mobile activation funnel:
+1. Mobile signup completed: 2,940 users
+2. First project opened: 1,660 users (56%)
+3. First task created: 812 users (28%)
+4. First task assigned: 390 users (13%)
+
+Comparison:
+Desktop users create a first task at 44%, while mobile users create a first task at 28%.
+
+Observed issue:
+The mobile task creation form has a 41% abandonment rate when the assignee picker is opened. Session recordings show users scrolling through long teammate lists and backing out.
+
+Segment note:
+Mobile usage is highest among operations managers and field coordinators.

@@ -1,0 +1,23 @@
+DOC_ID: DEC-009
+DOC_TYPE: decision_log
+TITLE: Decision log: permissions audit logs
+DATE: 2026-03-10
+PERSONA: IT Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: audit_logs
+SOURCE_RELIABILITY: high
+---
+Meeting summary:
+Product, design, engineering, and customer-facing teams reviewed evidence about permissions audit logs.
+
+Signals discussed:
+- security reviews take too long because admins cannot explain who changed access.
+- Customers asked for filterable audit logs for role changes, exports, and admin actions.
+- The team needs a measurable way to track time to complete access review.
+
+Decision:
+Prioritize the smallest workflow change that improves confidence before users commit the action.
+
+Open question:
+Should this ship as a default behavior or an advanced control?

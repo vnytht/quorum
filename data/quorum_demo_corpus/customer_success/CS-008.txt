@@ -1,0 +1,21 @@
+DOC_ID: CS-008
+DOC_TYPE: customer_success
+TITLE: CS note: roadmap prioritization
+DATE: 2026-03-09
+PERSONA: Product Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: roadmap_prioritization
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised roadmap prioritization during implementation. They said PMs cannot connect roadmap choices back to customer evidence and revenue impact.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize evidence-weighted opportunity scoring and linked customer asks. Track roadmap decision cycle time after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

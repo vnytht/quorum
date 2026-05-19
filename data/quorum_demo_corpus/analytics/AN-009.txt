@@ -1,0 +1,25 @@
+DOC_ID: AN-009
+DOC_TYPE: analytics_summary
+TITLE: Analysis: bulk actions
+DATE: 2026-03-10
+PERSONA: Team Lead
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: bulk_actions
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-10 to 2026-03-10
+
+Workflow analyzed: bulk actions
+
+Funnel:
+1. Workflow opened: 4533 sessions
+2. Key action started: 2861 sessions
+3. Review or confirmation reached: 1453 sessions
+4. Workflow completed: 779 sessions
+
+Observed issue:
+admins are afraid bulk updates will modify the wrong tasks. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need preview affected records, undo bulk changes, and show a confirmation summary. Suggested success metric: bulk action completion without support contact.

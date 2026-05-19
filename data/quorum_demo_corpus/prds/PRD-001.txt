@@ -1,0 +1,23 @@
+DOC_ID: PRD-001
+DOC_TYPE: prd
+TITLE: Workspace onboarding v1
+DATE: 2025-11-14
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: workspace_setup
+SOURCE_RELIABILITY: medium
+---
+Problem:
+New workspaces often remain empty because admins do not understand what to do after signup.
+
+V1 requirements:
+1. Show a setup checklist with three steps: create project, invite team, complete first handoff.
+2. Add sample project templates for marketing launch, customer onboarding, and product planning.
+3. Send reminder email if no collaborator is invited within 48 hours.
+
+Decision:
+The team intentionally placed "invite team" as the second checklist step to encourage collaboration early.
+
+Open question:
+Should admins be allowed to complete setup before inviting anyone, or would that reduce collaboration momentum?

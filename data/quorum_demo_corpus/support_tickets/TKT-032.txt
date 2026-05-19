@@ -1,0 +1,20 @@
+DOC_ID: TKT-032
+DOC_TYPE: support_ticket
+TITLE: Support ticket: onboarding experiments
+DATE: 2026-03-09
+PERSONA: Growth PM
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: onboarding_experiments
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Need help with onboarding experiments
+
+BODY:
+We are blocked because teams cannot tell which onboarding checklist variant improves activation. The current experience does not explain what will happen next, so we are afraid to continue.
+
+Expected behavior:
+Please add experiment labels, cohort metrics, and activation lift reporting. We need this to reduce support back-and-forth and complete the workflow confidently.
+
+Business impact:
+This affects activation lift by cohort and creates extra operational work for our team.

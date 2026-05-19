@@ -1,0 +1,18 @@
+DOC_ID: SALE-011
+DOC_TYPE: sales_note
+TITLE: Sales note: performance
+DATE: 2026-03-12
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: performance
+SOURCE_RELIABILITY: medium
+---
+Sales note:
+The buyer asked about performance during evaluation. They compared RelayOps against competitors that make the workflow easier to verify.
+
+Objection:
+"large workspaces load slowly and make users think the app is broken. We need to know the product can handle this before we roll it out."
+
+Requested proof:
+Show faster project loading, skeleton states, and clear progress feedback and provide evidence that p95 project load time improves for similar customers.

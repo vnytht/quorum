@@ -1,0 +1,16 @@
+DOC_ID: TKT-009
+DOC_TYPE: support_ticket
+TITLE: SCIM provisioning matched wrong user
+DATE: 2026-02-19
+PERSONA: IT Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: sso_provisioning
+SOURCE_RELIABILITY: high
+---
+SUBJECT: Need SCIM dry-run before provisioning
+
+BODY:
+During SCIM setup, one user was matched to the wrong existing account because their email alias changed. We need a preview before provisioning runs.
+
+The setup flow should show users to create, users to match, users to deactivate, and conflicts that require review.

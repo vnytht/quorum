@@ -1,0 +1,22 @@
+DOC_ID: TKT-005
+DOC_TYPE: support_ticket
+TITLE: Billing page unclear when adding seats
+DATE: 2026-02-13
+PERSONA: Finance Admin
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: pricing_upgrade
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Need clearer seat pricing before confirming
+
+BODY:
+We tried to add five seats but could not tell whether the charge was prorated or immediate. The confirmation page showed the new total but did not show the current total, delta, renewal date, or tax.
+
+Finance needs a simple breakdown before approving seat expansion:
+- current monthly cost
+- new monthly cost
+- prorated charge today
+- renewal impact
+
+Without this, we have to contact support for every seat change.

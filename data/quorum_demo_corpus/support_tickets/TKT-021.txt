@@ -1,0 +1,20 @@
+DOC_ID: TKT-021
+DOC_TYPE: support_ticket
+TITLE: Support ticket: AI summaries
+DATE: 2026-03-22
+PERSONA: Product Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: ai_summaries
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Need help with AI summaries
+
+BODY:
+We are blocked because users do not trust AI summaries when cited evidence is missing or too broad. The current experience does not explain what will happen next, so we are afraid to continue.
+
+Expected behavior:
+Please add sentence-level citations, confidence labels, and a way to correct summaries. We need this to reduce support back-and-forth and complete the workflow confidently.
+
+Business impact:
+This affects AI summary acceptance rate and creates extra operational work for our team.

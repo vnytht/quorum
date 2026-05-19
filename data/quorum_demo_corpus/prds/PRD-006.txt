@@ -1,0 +1,21 @@
+DOC_ID: PRD-006
+DOC_TYPE: prd
+TITLE: PRD: notification digests
+DATE: 2026-03-07
+PERSONA: Project Manager
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: notification_digest
+SOURCE_RELIABILITY: medium
+---
+Problem:
+Customers struggle with notification digests because users ignore notifications because real updates are mixed with low-value noise.
+
+V0 requirements:
+1. Provide daily digest controls, priority filters, and quiet hours.
+2. Instrument notification engagement rate.
+3. Show clear empty, loading, success, and error states.
+4. Preserve an audit trail of important user actions.
+
+Non-goal:
+Do not redesign the entire product area in the first release.

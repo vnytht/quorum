@@ -1,0 +1,17 @@
+DOC_ID: SALE-005
+DOC_TYPE: sales_note
+TITLE: API buyer asks for webhook replay
+DATE: 2026-02-22
+PERSONA: Engineering Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: api_webhooks
+SOURCE_RELIABILITY: medium
+---
+Account: Kestrel Systems
+
+Sales note:
+Technical buyer asked whether RelayOps supports webhook replay, event delivery logs, and payload inspection. They said this is required before integrating RelayOps into their internal operations platform.
+
+Concern:
+Without replay and logs, failed events become invisible operational risk.

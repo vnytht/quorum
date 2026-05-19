@@ -1,0 +1,23 @@
+DOC_ID: DEC-006
+DOC_TYPE: decision_log
+TITLE: Decision log: data imports
+DATE: 2026-03-07
+PERSONA: Operations Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: data_migration
+SOURCE_RELIABILITY: high
+---
+Meeting summary:
+Product, design, engineering, and customer-facing teams reviewed evidence about data imports.
+
+Signals discussed:
+- CSV and CRM imports fail silently or require manual cleanup.
+- Customers asked for preview field mapping, validation errors, and rollback before committing an import.
+- The team needs a measurable way to track successful first import rate.
+
+Decision:
+Prioritize the smallest workflow change that improves confidence before users commit the action.
+
+Open question:
+Should this ship as a default behavior or an advanced control?

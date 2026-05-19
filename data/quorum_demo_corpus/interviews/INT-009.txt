@@ -1,0 +1,21 @@
+DOC_ID: INT-009
+DOC_TYPE: interview
+TITLE: Product lead loses decisions in comment threads
+DATE: 2026-02-19
+PERSONA: Product Lead
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: comments_mentions
+SOURCE_RELIABILITY: high
+---
+Interviewer: Where do product decisions get captured?
+
+Participant: Honestly, too many decisions are buried in comments. Someone asks a question, three people discuss it, and the final decision is just a comment halfway down the thread.
+
+Interviewer: What happens later?
+
+Participant: A month later someone asks why we chose that path, and I have to search through old threads. It makes PRD follow-up painful.
+
+Interviewer: What would help?
+
+Participant: Let me mark a comment as a decision and pull it into a decision log automatically.

@@ -1,0 +1,25 @@
+DOC_ID: INT-001
+DOC_TYPE: interview
+TITLE: Workspace admin hesitates before inviting team
+DATE: 2026-01-12
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: team_invitation
+SOURCE_RELIABILITY: high
+---
+Interviewer: Walk me through what happens after you create a RelayOps workspace.
+
+Participant: I usually create the workspace, set up one project, and then stop. The invite step makes me nervous because I cannot tell what people will see once they join.
+
+Interviewer: What specifically is unclear?
+
+Participant: The roles say "manager", "editor", and "viewer", but I do not know if that applies to the entire workspace or only the project. We handle customer launch plans, so I do not want a contractor seeing the wrong account notes.
+
+Interviewer: What do you do instead?
+
+Participant: I open a test workspace with my personal email and invite myself. It takes 20 or 30 minutes, but it feels safer than accidentally exposing data.
+
+Interviewer: What would help?
+
+Participant: A preview. Before sending invites, show me exactly what the person can see and change. I would invite people much earlier if I had that confidence.

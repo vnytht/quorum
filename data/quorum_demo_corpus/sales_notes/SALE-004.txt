@@ -1,0 +1,20 @@
+DOC_ID: SALE-004
+DOC_TYPE: sales_note
+TITLE: Enterprise buyer asks about SSO dry run
+DATE: 2026-02-18
+PERSONA: Economic Buyer
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: sso_provisioning
+SOURCE_RELIABILITY: medium
+---
+Account: Elm Ridge Health
+
+Sales note:
+Buyer asked whether IT can preview SSO and SCIM changes before rollout. They compared RelayOps against tools that show a provisioning preview and conflict report.
+
+Objection:
+"Our IT team will not turn this on unless they can see exactly what happens to users and groups."
+
+Follow-up:
+Send documentation for SSO test mode or roadmap for provisioning dry run.

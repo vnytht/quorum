@@ -1,0 +1,21 @@
+DOC_ID: DEC-003
+DOC_TYPE: decision_log
+TITLE: Slack alert defaults decision log
+DATE: 2026-02-18
+PERSONA: Product Leadership
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: integration_alerts
+SOURCE_RELIABILITY: high
+---
+Meeting summary:
+Team reviewed Slack integration retention and customer feedback.
+
+Decision:
+Change the default alert preset from "all activity" to "important changes" for new Slack connections.
+
+Rationale:
+Customers value alerts for blocked tasks and owner changes, but duplicate low-value comments cause channel muting and lower trust in RelayOps notifications.
+
+Open question:
+Should existing customers be migrated to the quieter default or prompted to choose?

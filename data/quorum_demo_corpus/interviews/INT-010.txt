@@ -1,0 +1,21 @@
+DOC_ID: INT-010
+DOC_TYPE: interview
+TITLE: Engineer struggles with webhook debugging
+DATE: 2026-02-20
+PERSONA: Engineering Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: api_webhooks
+SOURCE_RELIABILITY: high
+---
+Interviewer: How was the API integration process?
+
+Participant: The API itself was fine, but webhook debugging was painful. We had no replay tool and no clear delivery logs.
+
+Interviewer: What did your team do?
+
+Participant: We built a temporary endpoint just to capture payloads. That should not be necessary for a product we are paying for.
+
+Interviewer: What would help?
+
+Participant: Show webhook attempts, response codes, payload preview, and a replay button.

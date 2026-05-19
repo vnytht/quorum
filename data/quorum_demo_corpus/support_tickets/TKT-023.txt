@@ -1,0 +1,20 @@
+DOC_ID: TKT-023
+DOC_TYPE: support_ticket
+TITLE: Support ticket: mobile offline mode
+DATE: 2026-03-24
+PERSONA: Field Coordinator
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: mobile_offline
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Need help with mobile offline mode
+
+BODY:
+We are blocked because field teams lose work when connectivity drops. The current experience does not explain what will happen next, so we are afraid to continue.
+
+Expected behavior:
+Please add offline drafts, sync status, conflict resolution, and retry controls. We need this to reduce support back-and-forth and complete the workflow confidently.
+
+Business impact:
+This affects mobile task save success rate and creates extra operational work for our team.

@@ -1,0 +1,20 @@
+DOC_ID: TKT-019
+DOC_TYPE: support_ticket
+TITLE: Support ticket: permissions audit logs
+DATE: 2026-03-20
+PERSONA: IT Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: audit_logs
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Need help with permissions audit logs
+
+BODY:
+We are blocked because security reviews take too long because admins cannot explain who changed access. The current experience does not explain what will happen next, so we are afraid to continue.
+
+Expected behavior:
+Please add filterable audit logs for role changes, exports, and admin actions. We need this to reduce support back-and-forth and complete the workflow confidently.
+
+Business impact:
+This affects time to complete access review and creates extra operational work for our team.

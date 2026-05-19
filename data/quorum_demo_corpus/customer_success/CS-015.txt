@@ -1,0 +1,21 @@
+DOC_ID: CS-015
+DOC_TYPE: customer_success
+TITLE: CS note: onboarding experiments
+DATE: 2026-03-16
+PERSONA: Growth PM
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: onboarding_experiments
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised onboarding experiments during implementation. They said teams cannot tell which onboarding checklist variant improves activation.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize experiment labels, cohort metrics, and activation lift reporting. Track activation lift by cohort after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

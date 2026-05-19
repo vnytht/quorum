@@ -1,0 +1,18 @@
+DOC_ID: SALE-012
+DOC_TYPE: sales_note
+TITLE: Sales note: data imports
+DATE: 2026-03-13
+PERSONA: Operations Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: data_migration
+SOURCE_RELIABILITY: medium
+---
+Sales note:
+The buyer asked about data imports during evaluation. They compared RelayOps against competitors that make the workflow easier to verify.
+
+Objection:
+"CSV and CRM imports fail silently or require manual cleanup. We need to know the product can handle this before we roll it out."
+
+Requested proof:
+Show preview field mapping, validation errors, and rollback before committing an import and provide evidence that successful first import rate improves for similar customers.

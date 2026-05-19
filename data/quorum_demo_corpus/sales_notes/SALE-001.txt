@@ -1,0 +1,19 @@
+DOC_ID: SALE-001
+DOC_TYPE: sales_note
+TITLE: Prospect asks for role templates during evaluation
+DATE: 2026-01-18
+PERSONA: Economic Buyer
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: permission_setup
+SOURCE_RELIABILITY: medium
+---
+Account: Northstar Analytics
+
+Sales note:
+Buyer liked shared workspaces but paused during security review. They asked whether RelayOps supports role templates for common team structures: internal team, agency partner, customer viewer, and executive sponsor.
+
+The sales engineer spent 18 minutes explaining workspace roles versus project roles. Buyer said, "If our admins have to reason through this for every rollout, adoption will be slow."
+
+Follow-up requested:
+Send documentation showing exactly what each collaborator type can access.

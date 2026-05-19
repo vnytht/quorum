@@ -1,0 +1,21 @@
+DOC_ID: CS-017
+DOC_TYPE: customer_success
+TITLE: CS note: notification digests
+DATE: 2026-03-18
+PERSONA: Project Manager
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: notification_digest
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised notification digests during implementation. They said users ignore notifications because real updates are mixed with low-value noise.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize daily digest controls, priority filters, and quiet hours. Track notification engagement rate after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

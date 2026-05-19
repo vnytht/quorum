@@ -1,0 +1,18 @@
+DOC_ID: SALE-009
+DOC_TYPE: sales_note
+TITLE: Sales note: roadmap prioritization
+DATE: 2026-03-10
+PERSONA: Product Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: roadmap_prioritization
+SOURCE_RELIABILITY: medium
+---
+Sales note:
+The buyer asked about roadmap prioritization during evaluation. They compared RelayOps against competitors that make the workflow easier to verify.
+
+Objection:
+"PMs cannot connect roadmap choices back to customer evidence and revenue impact. We need to know the product can handle this before we roll it out."
+
+Requested proof:
+Show evidence-weighted opportunity scoring and linked customer asks and provide evidence that roadmap decision cycle time improves for similar customers.

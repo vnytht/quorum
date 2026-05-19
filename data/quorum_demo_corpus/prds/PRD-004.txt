@@ -1,0 +1,21 @@
+DOC_ID: PRD-004
+DOC_TYPE: prd
+TITLE: Global search relevance v1
+DATE: 2026-02-12
+PERSONA: Operations Manager
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: global_search
+SOURCE_RELIABILITY: medium
+---
+Problem:
+Global search loses user trust when known work exists but does not appear in results.
+
+V1 requirements:
+1. Include archived projects in search with an archive badge.
+2. Index customer aliases and old project codes from notes.
+3. Show a helpful empty state when filtered content is excluded.
+4. Track zero-result queries and manual navigation after search.
+
+Open question:
+Should archived results rank lower by default or appear only when the query strongly matches?

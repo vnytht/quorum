@@ -1,0 +1,23 @@
+DOC_ID: DEC-008
+DOC_TYPE: decision_log
+TITLE: Decision log: bulk actions
+DATE: 2026-03-09
+PERSONA: Team Lead
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: bulk_actions
+SOURCE_RELIABILITY: high
+---
+Meeting summary:
+Product, design, engineering, and customer-facing teams reviewed evidence about bulk actions.
+
+Signals discussed:
+- admins are afraid bulk updates will modify the wrong tasks.
+- Customers asked for preview affected records, undo bulk changes, and show a confirmation summary.
+- The team needs a measurable way to track bulk action completion without support contact.
+
+Decision:
+Prioritize the smallest workflow change that improves confidence before users commit the action.
+
+Open question:
+Should this ship as a default behavior or an advanced control?

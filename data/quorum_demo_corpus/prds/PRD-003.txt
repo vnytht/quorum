@@ -1,0 +1,21 @@
+DOC_ID: PRD-003
+DOC_TYPE: prd
+TITLE: Billing transparency for seat expansion
+DATE: 2026-02-01
+PERSONA: Finance Admin
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: pricing_upgrade
+SOURCE_RELIABILITY: medium
+---
+Problem:
+Seat expansion stalls when admins cannot explain the immediate and renewal cost impact to finance.
+
+V0 requirements:
+1. Show current cost, new cost, and delta before confirmation.
+2. Explain prorated charge due today.
+3. Show renewal date and renewal amount.
+4. Provide a downloadable approval receipt after purchase.
+
+Non-goal:
+Do not redesign packaging or introduce new pricing tiers in this release.

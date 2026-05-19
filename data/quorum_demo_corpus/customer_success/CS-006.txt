@@ -1,0 +1,17 @@
+DOC_ID: CS-006
+DOC_TYPE: customer_success
+TITLE: API pilot delayed by webhook observability gap
+DATE: 2026-02-24
+PERSONA: Customer Success Manager
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: api_webhooks
+SOURCE_RELIABILITY: high
+---
+Account: Northstar Analytics
+
+CSM note:
+The API pilot is delayed because the customer cannot validate webhook deliveries without engineering support. They asked for event logs, retry status, payload preview, and replay.
+
+Expansion risk:
+The account will not move the integration into production until webhook debugging is self-serve.

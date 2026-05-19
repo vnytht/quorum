@@ -1,0 +1,44 @@
+[
+  {
+    "id": "Q01",
+    "query": "Why are admins hesitant to invite collaborators?",
+    "expected_sources": ["INT-001.txt", "TKT-001.txt", "CS-001.txt"],
+    "expected_themes": ["permission confusion", "data exposure", "invite preview"],
+    "expected_personas": ["Workspace Admin"]
+  },
+  {
+    "id": "Q02",
+    "query": "What evidence supports building a permissions preview?",
+    "expected_sources": ["INT-001.txt", "TKT-001.txt", "SALE-001.txt"],
+    "expected_themes": ["preview access", "role clarity", "security review"],
+    "expected_personas": ["Workspace Admin", "Economic Buyer"]
+  },
+  {
+    "id": "Q03",
+    "query": "Why are invite emails not converting collaborators?",
+    "expected_sources": ["INT-002.txt", "TKT-002.txt"],
+    "expected_themes": ["generic invite", "missing project context", "separate explanation"],
+    "expected_personas": ["Team Lead"]
+  },
+  {
+    "id": "Q04",
+    "query": "What does analytics say about team activation drop-off?",
+    "expected_sources": ["AN-001.txt", "DEC-001.txt"],
+    "expected_themes": ["project creation to invite drop-off", "38% invite conversion", "22% activated team"],
+    "expected_personas": ["Product Analyst", "Product Leadership"]
+  },
+  {
+    "id": "Q05",
+    "query": "What should we prioritize to improve team activation?",
+    "expected_sources": ["INT-001.txt", "INT-003.txt", "AN-001.txt", "DEC-001.txt"],
+    "expected_themes": ["permission clarity", "setup readiness", "invite timing"],
+    "expected_personas": ["Workspace Admin", "Product Leadership"]
+  },
+  {
+    "id": "Q06",
+    "query": "What are the risks of inviting teammates too early?",
+    "expected_sources": ["INT-003.txt", "PRD-001.txt", "TKT-003.txt"],
+    "expected_themes": ["empty workspace", "notification confusion", "premature invite timing"],
+    "expected_personas": ["Workspace Admin", "Operations Manager"]
+  }
+]

@@ -1,0 +1,23 @@
+DOC_ID: DEC-010
+DOC_TYPE: decision_log
+TITLE: Decision log: onboarding experiments
+DATE: 2026-03-11
+PERSONA: Growth PM
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: onboarding_experiments
+SOURCE_RELIABILITY: high
+---
+Meeting summary:
+Product, design, engineering, and customer-facing teams reviewed evidence about onboarding experiments.
+
+Signals discussed:
+- teams cannot tell which onboarding checklist variant improves activation.
+- Customers asked for experiment labels, cohort metrics, and activation lift reporting.
+- The team needs a measurable way to track activation lift by cohort.
+
+Decision:
+Prioritize the smallest workflow change that improves confidence before users commit the action.
+
+Open question:
+Should this ship as a default behavior or an advanced control?

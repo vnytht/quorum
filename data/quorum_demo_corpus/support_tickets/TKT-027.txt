@@ -1,0 +1,20 @@
+DOC_ID: TKT-027
+DOC_TYPE: support_ticket
+TITLE: Support ticket: performance
+DATE: 2026-03-04
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: performance
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Need help with performance
+
+BODY:
+We are blocked because large workspaces load slowly and make users think the app is broken. The current experience does not explain what will happen next, so we are afraid to continue.
+
+Expected behavior:
+Please add faster project loading, skeleton states, and clear progress feedback. We need this to reduce support back-and-forth and complete the workflow confidently.
+
+Business impact:
+This affects p95 project load time and creates extra operational work for our team.

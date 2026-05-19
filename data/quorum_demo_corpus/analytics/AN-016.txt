@@ -1,0 +1,25 @@
+DOC_ID: AN-016
+DOC_TYPE: analytics_summary
+TITLE: Analysis: roadmap prioritization
+DATE: 2026-03-17
+PERSONA: Product Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: roadmap_prioritization
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-17 to 2026-03-17
+
+Workflow analyzed: roadmap prioritization
+
+Funnel:
+1. Workflow opened: 4792 sessions
+2. Key action started: 3064 sessions
+3. Review or confirmation reached: 1572 sessions
+4. Workflow completed: 856 sessions
+
+Observed issue:
+PMs cannot connect roadmap choices back to customer evidence and revenue impact. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need evidence-weighted opportunity scoring and linked customer asks. Suggested success metric: roadmap decision cycle time.

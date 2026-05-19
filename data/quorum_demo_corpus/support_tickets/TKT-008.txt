@@ -1,0 +1,16 @@
+DOC_ID: TKT-008
+DOC_TYPE: support_ticket
+TITLE: Automation condition wording is confusing
+DATE: 2026-02-20
+PERSONA: Team Lead
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: automation_rules
+SOURCE_RELIABILITY: medium
+---
+SUBJECT: Automation builder terminology is hard to understand
+
+BODY:
+I tried to create an automation that sends a Slack alert when a task is blocked for more than three days. I could not figure out which condition to use because the options mention object attributes and state transitions.
+
+Please provide plain-language automation templates for common workflows.

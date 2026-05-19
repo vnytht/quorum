@@ -1,0 +1,21 @@
+DOC_ID: PRD-008
+DOC_TYPE: prd
+TITLE: PRD: enterprise admin controls
+DATE: 2026-03-09
+PERSONA: IT Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: enterprise_admin_controls
+SOURCE_RELIABILITY: medium
+---
+Problem:
+Customers struggle with enterprise admin controls because large customers need delegated administration without granting full account owner access.
+
+V0 requirements:
+1. Provide scoped admin roles, approval policies, and admin activity visibility.
+2. Instrument enterprise rollout completion rate.
+3. Show clear empty, loading, success, and error states.
+4. Preserve an audit trail of important user actions.
+
+Non-goal:
+Do not redesign the entire product area in the first release.

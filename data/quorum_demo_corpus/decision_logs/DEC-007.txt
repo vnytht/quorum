@@ -1,0 +1,23 @@
+DOC_ID: DEC-007
+DOC_TYPE: decision_log
+TITLE: Decision log: dashboard sharing
+DATE: 2026-03-08
+PERSONA: RevOps Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: dashboard_sharing
+SOURCE_RELIABILITY: high
+---
+Meeting summary:
+Product, design, engineering, and customer-facing teams reviewed evidence about dashboard sharing.
+
+Signals discussed:
+- stakeholders cannot access shared dashboards without the right permissions.
+- Customers asked for share links with viewer controls, expiration, and visible access warnings.
+- The team needs a measurable way to track dashboard share completion rate.
+
+Decision:
+Prioritize the smallest workflow change that improves confidence before users commit the action.
+
+Open question:
+Should this ship as a default behavior or an advanced control?

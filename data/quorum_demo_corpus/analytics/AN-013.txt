@@ -1,0 +1,25 @@
+DOC_ID: AN-013
+DOC_TYPE: analytics_summary
+TITLE: Analysis: notification digests
+DATE: 2026-03-14
+PERSONA: Project Manager
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: notification_digest
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-14 to 2026-03-14
+
+Workflow analyzed: notification digests
+
+Funnel:
+1. Workflow opened: 4681 sessions
+2. Key action started: 2977 sessions
+3. Review or confirmation reached: 1521 sessions
+4. Workflow completed: 823 sessions
+
+Observed issue:
+users ignore notifications because real updates are mixed with low-value noise. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need daily digest controls, priority filters, and quiet hours. Suggested success metric: notification engagement rate.

@@ -1,0 +1,21 @@
+DOC_ID: CS-013
+DOC_TYPE: customer_success
+TITLE: CS note: bulk actions
+DATE: 2026-03-14
+PERSONA: Team Lead
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: bulk_actions
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised bulk actions during implementation. They said admins are afraid bulk updates will modify the wrong tasks.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize preview affected records, undo bulk changes, and show a confirmation summary. Track bulk action completion without support contact after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

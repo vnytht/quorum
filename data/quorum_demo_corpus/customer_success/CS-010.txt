@@ -1,0 +1,21 @@
+DOC_ID: CS-010
+DOC_TYPE: customer_success
+TITLE: CS note: performance
+DATE: 2026-03-11
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: performance
+SOURCE_RELIABILITY: medium
+---
+Account note:
+The customer raised performance during implementation. They said large workspaces load slowly and make users think the app is broken.
+
+Observed pattern:
+The champion can describe the desired outcome, but does not trust the current flow enough to proceed without guidance.
+
+CS recommendation:
+Prioritize faster project loading, skeleton states, and clear progress feedback. Track p95 project load time after release.
+
+Expansion risk:
+If unresolved, the account may require high-touch support for rollout.

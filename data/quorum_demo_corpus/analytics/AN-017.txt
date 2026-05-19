@@ -1,0 +1,25 @@
+DOC_ID: AN-017
+DOC_TYPE: analytics_summary
+TITLE: Analysis: localization
+DATE: 2026-03-18
+PERSONA: Regional Ops Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: localization
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-18 to 2026-03-18
+
+Workflow analyzed: localization
+
+Funnel:
+1. Workflow opened: 4829 sessions
+2. Key action started: 3093 sessions
+3. Review or confirmation reached: 1589 sessions
+4. Workflow completed: 867 sessions
+
+Observed issue:
+non-US teams struggle with untranslated setup, date formats, and approval language. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need localized onboarding, regional formatting, and translated templates. Suggested success metric: non-US activation rate.

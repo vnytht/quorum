@@ -1,0 +1,17 @@
+DOC_ID: SALE-006
+DOC_TYPE: sales_note
+TITLE: Buyer wants better global search for scaled teams
+DATE: 2026-02-23
+PERSONA: Department Lead
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: global_search
+SOURCE_RELIABILITY: medium
+---
+Account: Osprey Manufacturing
+
+Sales note:
+Buyer asked how global search handles archived projects, customer aliases, and old project codes. They said search quality matters because they have hundreds of active and archived workspaces.
+
+Objection:
+"If people cannot find old work, they will recreate it or ask operations for help."

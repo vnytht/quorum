@@ -1,0 +1,25 @@
+DOC_ID: AN-024
+DOC_TYPE: analytics_summary
+TITLE: Analysis: AI summaries
+DATE: 2026-03-01
+PERSONA: Product Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: ai_summaries
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-02-05 to 2026-03-05
+
+Workflow analyzed: AI summaries
+
+Funnel:
+1. Workflow opened: 5088 sessions
+2. Key action started: 3296 sessions
+3. Review or confirmation reached: 1708 sessions
+4. Workflow completed: 944 sessions
+
+Observed issue:
+users do not trust AI summaries when cited evidence is missing or too broad. The strongest drop-off appears when users need to understand system behavior before committing the action.
+
+Opportunity:
+Users need sentence-level citations, confidence labels, and a way to correct summaries. Suggested success metric: AI summary acceptance rate.

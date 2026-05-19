@@ -1,0 +1,26 @@
+DOC_ID: AN-002
+DOC_TYPE: analytics_summary
+TITLE: Report export usage and failure rate
+DATE: 2026-02-12
+PERSONA: Product Analyst
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: reporting_export
+SOURCE_RELIABILITY: high
+---
+Analysis period: 2026-01-01 to 2026-02-10
+
+Report export funnel:
+1. Report viewed: 6,420 sessions
+2. Export menu opened: 2,180 sessions (34%)
+3. Export format selected: 1,340 sessions (21%)
+4. Export completed: 905 sessions (14%)
+
+Drop-off:
+The largest drop happens after users open the export menu. CSV exports complete successfully 91% of the time, while PDF exports complete successfully 62% of the time.
+
+Segment note:
+Enterprise users disproportionately choose PDF because they share reports in leadership meetings. Mid-market users choose CSV for spreadsheet analysis.
+
+Observed issue:
+Users retry failed PDF exports an average of 2.4 times before abandoning.

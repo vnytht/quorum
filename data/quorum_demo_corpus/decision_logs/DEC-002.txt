@@ -1,0 +1,23 @@
+DOC_ID: DEC-002
+DOC_TYPE: decision_log
+TITLE: Mobile task creation prioritization decision
+DATE: 2026-02-15
+PERSONA: Product Leadership
+COMPANY_SEGMENT: All
+PLAN_TYPE: All
+WORKFLOW: mobile_onboarding
+SOURCE_RELIABILITY: high
+---
+Meeting summary:
+Product leadership reviewed mobile activation data and support feedback.
+
+Signals discussed:
+- Mobile users create first tasks at 28%, compared with 44% on desktop.
+- Assignee picker abandonment is the largest mobile task creation issue.
+- Operations managers use mobile in field contexts where speed matters.
+
+Decision:
+Prioritize project-scoped assignee suggestions for mobile task creation before rebuilding the entire mobile onboarding flow.
+
+Success metric:
+Increase mobile first-task creation from 28% to 36%.

@@ -1,0 +1,20 @@
+DOC_ID: CS-001
+DOC_TYPE: customer_success
+TITLE: Expansion blocked because champion is only active user
+DATE: 2026-02-05
+PERSONA: Customer Success Manager
+COMPANY_SEGMENT: Mid-market
+PLAN_TYPE: Business
+WORKFLOW: team_activation
+SOURCE_RELIABILITY: high
+---
+Account: Brightline Studio
+
+CSM note:
+Champion is active daily and has created 9 projects, but only 2 of 15 purchased seats have accepted invites. Champion says she does not want to invite more people until she can "clean up permissions and make sure each client workspace is safe."
+
+Expansion risk:
+The customer will not move to annual contract unless team adoption improves. The champion requested a setup review call and asked for a simple checklist that tells her when it is safe to invite the broader team.
+
+Observed pattern:
+High solo usage, low team activation.

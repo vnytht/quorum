@@ -1,0 +1,18 @@
+DOC_ID: TKT-004
+DOC_TYPE: support_ticket
+TITLE: PDF export failed before customer QBR
+DATE: 2026-02-11
+PERSONA: Customer Success Manager
+COMPANY_SEGMENT: Enterprise
+PLAN_TYPE: Enterprise
+WORKFLOW: reporting_export
+SOURCE_RELIABILITY: high
+---
+SUBJECT: PDF export failed for QBR report
+
+BODY:
+I tried to export the account health report before a customer QBR. The PDF export spinner ran for several minutes and then failed without an error message.
+
+The customer asked for a shareable PDF because they cannot access our internal workspace. I had to send screenshots instead, and the totals did not match the live dashboard because I forgot to apply one filter.
+
+Please add a clear error state and preserve the exact filters in exported reports.

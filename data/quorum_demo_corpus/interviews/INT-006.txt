@@ -1,0 +1,21 @@
+DOC_ID: INT-006
+DOC_TYPE: interview
+TITLE: Admin confused by pricing and seat expansion
+DATE: 2026-02-08
+PERSONA: Workspace Admin
+COMPANY_SEGMENT: SMB
+PLAN_TYPE: Team
+WORKFLOW: pricing_upgrade
+SOURCE_RELIABILITY: high
+---
+Interviewer: Tell me about the last time you tried to add seats.
+
+Participant: I wanted to add three people, but the price changed in a way I did not understand. It looked like adding seats moved us into a different plan.
+
+Interviewer: What did you do?
+
+Participant: I stopped and asked finance to review it. We delayed adding the team for a week because nobody wanted to accidentally upgrade the whole account.
+
+Interviewer: What would make it clearer?
+
+Participant: Show the price before and after, explain whether this is just seats or a plan upgrade, and show when the charge starts.
